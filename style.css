@@ -1,4 +1,4 @@
-* {
+﻿* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -102,6 +102,128 @@ body {
   text-align: center;
   margin-bottom: 10px;
 }
+/* Páginas internas */
+.nav-links {
+  flex-wrap: wrap;
+  row-gap: 12px;
+}
+.nav-links li a.ativo,
+.nav-links li a:hover {
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.nav-links a:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 5px;
+}
+.pagina {
+  max-width: 1280px;
+  margin: 0 auto;
+  min-height: 70vh;
+}
+.pagina h1 {
+  margin-bottom: 15px;
+}
+.pagina h2 {
+  color: #eb4c00;
+  margin-bottom: 16px;
+}
+.texto-pagina {
+  text-align: left;
+  line-height: 1.7;
+}
+.texto-pagina p {
+  margin-bottom: 16px;
+}
+.secao {
+  max-width: 1160px;
+  margin: 45px auto;
+}
+.secao h2 {
+  text-align: left;
+}
+.compacto {
+  max-width: 680px;
+}
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.galeria img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.galeria-inl img {
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: contain;
+}
+.media-placeholder {
+  min-height: 180px;
+  border-radius: 8px;
+  background: #ddd;
+  color: #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+.equipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px;
+  margin: 45px auto;
+  max-width: 1100px;
+}
+.pessoa {
+  background: white;
+  border-radius: 8px;
+  padding: 26px 20px;
+  line-height: 1.6;
+}
+.pessoa h2 {
+  font-size: 1.15rem;
+  margin: 18px 0 8px;
+}
+.foto-pessoa {
+  object-fit: cover;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+  margin: 0 auto;
+}
+@media (max-width: 600px) {
+  .navbar {
+    padding: 18px;
+  }
+  .nav-links {
+    gap: 14px 20px;
+  }
+  .conteudo {
+    padding: 32px 20px;
+  }
+  .layout-duplo {
+    gap: 25px;
+    padding: 0;
+  }
+  .intro-projeto,
+  .video-libras {
+    min-width: 0;
+    flex-basis: 100%;
+  }
+}
+
 /* Páginas internas */
 .nav-links {
   flex-wrap: wrap;
